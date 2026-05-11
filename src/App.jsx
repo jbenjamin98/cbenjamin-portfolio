@@ -510,7 +510,7 @@ const Hero = () => {
             </svg>
           </div>
           <motion.img 
-            style={{ y: headshotY }} 
+            style={{ y: headshotY, x: "25%" }} 
             src={headshot} 
             alt="Christian Benjamin" 
             className="relative w-[100%] h-[100%] max-w-none object-cover z-10" 
